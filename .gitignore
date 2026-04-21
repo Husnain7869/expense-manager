@@ -1,0 +1,16 @@
+# Node / React
+node_modules/
+build/
+dist/
+
+# Python / FastAPI
+__pycache__/
+*.pyc
+venv/
+
+# Environment files
+.env
+.env.local
+
+# Misc
+.DS_Store
